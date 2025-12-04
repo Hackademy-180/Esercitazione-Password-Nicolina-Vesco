@@ -7,6 +7,7 @@ function check_length($string){
     if($length >=8 ){
         return true;
     }else{
+        echo "La password deve essere almeno di 8 caretteri";
         return false;
     }
 
@@ -70,7 +71,7 @@ do{
     $final_check=check_password($pwd);
     if(!$final_check)
         $pwd=readline("Inserisci nuovamente la password:");
-}while($final_check === $pwd);
+}while($final_check === false);
     echo "Benvenuto sul nostro sito \n";
 
 
